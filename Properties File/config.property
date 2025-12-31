@@ -1,0 +1,8 @@
+ChromeDriver = C:\SeleniumPrograms\ObjectRepository\Chrome WebDriver\chromedriver.exe
+FirefoxDriver = C:\SeleniumPrograms\ObjectRepository\FireFoxWebDriver\geckodriver.exe
+EdgeDriver = C:\SeleniumPrograms\ObjectRepository\EdgeBrowser Driver\msedgedriver.exe
+baseUrl= https://www.login.hiox.com/login?referrer=easycalculation.com
+UName = log_email
+PWord = log_password
+LoginButton = //*[@id="log_frm"]/div[4]/input[1]
+ExcelPath = 
